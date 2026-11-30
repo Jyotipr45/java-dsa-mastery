@@ -259,7 +259,7 @@ The full guides are listed in the [patterns index](../../Patterns/README.md).
 
 ### Easy
 
-None yet.
+- [001. Reverse Linked List](Easy/001-reverse-linked-list/README.md): turn every `next` reference around in one pass with `previous`, `current` and `next`, compared with recursion and copying the values.
 
 ### Medium
 
