@@ -208,7 +208,7 @@ Runs on Java 8, 11, 17, 21 and 25.
 ## 14. Interview Follow-ups
 
 - **Reverse Linked List II** ([LeetCode 92](https://leetcode.com/problems/reverse-linked-list-ii/), Medium). Reverse only positions `left` to `right`. Use a dummy node, walk to the node before `left`, reverse that stretch with the same loop, then reconnect both ends.
-- **Palindrome Linked List** ([LeetCode 234](https://leetcode.com/problems/palindrome-linked-list/), Easy). Find the middle with fast and slow references, reverse the second half, and compare it with the first half in O(1) extra space.
+- **Palindrome Linked List** ([LeetCode 234](https://leetcode.com/problems/palindrome-linked-list/), Easy). Find the middle with [fast and slow pointers](../../../../Patterns/FastAndSlowPointers.md), reverse the second half, and compare it with the first half in O(1) extra space.
 - **Reverse Nodes in k-Group** ([LeetCode 25](https://leetcode.com/problems/reverse-nodes-in-k-group/), Hard). Reverse every block of `k` nodes. The same loop runs on each block, and the hard part is reconnecting the blocks.
 - **Doubly linked list.** Swap `prev` and `next` in every node, and the old tail becomes the head.
 - **Do not change the input.** If the original list must stay intact, build a new list by adding a copy of each node at the front. That costs O(n) extra space.

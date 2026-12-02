@@ -10,7 +10,7 @@ The clues below are starting points, not rules. Several patterns can fit the sam
 |---|---|---|
 | [Two Pointers](TwoPointers.md) | Sorted input, or comparing elements from both ends | Written |
 | [Sliding Window](SlidingWindow.md) | Contiguous subarrays or substrings with a condition | Written |
-| Fast and Slow Pointers | Cycles, or finding the middle of a linked list | Planned |
+| [Fast and Slow Pointers](FastAndSlowPointers.md) | Cycles, or finding the middle of a linked list | Written |
 | [Prefix Sum](PrefixSum.md) | Sums over many ranges of a fixed array | Written |
 | [Hashing](Hashing.md) | Repeated lookups, counting or finding complements | Written |
 | Binary Search | Sorted data, or a monotonic answer space | Planned |
