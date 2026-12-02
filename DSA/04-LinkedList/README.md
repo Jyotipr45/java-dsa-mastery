@@ -251,7 +251,7 @@ On Java 21 and later, `LinkedList` is also a sequenced collection, so `reversed(
 
 The full guides are listed in the [patterns index](../../Patterns/README.md).
 
-- **Fast and Slow Pointers** for finding the middle node, detecting a cycle and finding where a cycle starts.
+- [Fast and Slow Pointers](../../Patterns/FastAndSlowPointers.md) for finding the middle node, detecting a cycle and finding where a cycle starts.
 - [Two Pointers](../../Patterns/TwoPointers.md) for two references a fixed distance apart, such as finding the `k`-th node from the end in one pass, and for merging two sorted lists.
 - [Hashing](../../Patterns/Hashing.md) for remembering nodes already visited, and for pairing a map with a doubly linked list to reach any node in O(1).
 
