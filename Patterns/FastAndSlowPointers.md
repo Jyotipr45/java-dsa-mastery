@@ -353,11 +353,10 @@ Clues are hints, not rules. Always check that the pattern's assumptions actually
 
 ## Practice problems
 
-None in this repository yet. The [Linked List topic guide](../DSA/04-LinkedList/README.md) lists linked list problems as they are added.
+- [Middle of the Linked List](../DSA/04-LinkedList/Easy/002-middle-of-the-linked-list/README.md) (Linked List, Easy): the second middle for even lengths, compared with counting first and copying into an `ArrayList`.
 
-Until then, these problems on LeetCode use the pattern directly:
+More problems that use the pattern directly, not in this repository yet:
 
-- [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list/) (LeetCode 876, Easy): the second middle for even lengths.
 - [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) (LeetCode 141, Easy): cycle detection.
 - [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) (LeetCode 142, Medium): the start of the cycle.
 - [Happy Number](https://leetcode.com/problems/happy-number/) (LeetCode 202, Easy): cycle detection on numbers.
