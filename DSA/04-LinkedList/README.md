@@ -261,6 +261,7 @@ The full guides are listed in the [patterns index](../../Patterns/README.md).
 
 - [001. Reverse Linked List](Easy/001-reverse-linked-list/README.md): turn every `next` reference around in one pass with `previous`, `current` and `next`, compared with recursion and copying the values.
 - [002. Middle of the Linked List](Easy/002-middle-of-the-linked-list/README.md): one pass with a slow and a fast pointer, returning the second middle for even lengths, compared with counting first and copying into an `ArrayList`.
+- [003. Linked List Cycle](Easy/003-linked-list-cycle/README.md): Floyd's slow and fast pointers compared by identity after every move, compared with a `HashSet` of visited nodes.
 
 ### Medium
 

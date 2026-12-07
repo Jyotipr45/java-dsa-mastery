@@ -354,10 +354,10 @@ Clues are hints, not rules. Always check that the pattern's assumptions actually
 ## Practice problems
 
 - [Middle of the Linked List](../DSA/04-LinkedList/Easy/002-middle-of-the-linked-list/README.md) (Linked List, Easy): the second middle for even lengths, compared with counting first and copying into an `ArrayList`.
+- [Linked List Cycle](../DSA/04-LinkedList/Easy/003-linked-list-cycle/README.md) (Linked List, Easy): cycle detection, compared with a `HashSet` of visited nodes, and why the pointers are compared after moving.
 
 More problems that use the pattern directly, not in this repository yet:
 
-- [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) (LeetCode 141, Easy): cycle detection.
 - [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) (LeetCode 142, Medium): the start of the cycle.
 - [Happy Number](https://leetcode.com/problems/happy-number/) (LeetCode 202, Easy): cycle detection on numbers.
 - [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) (LeetCode 234, Easy): the first middle, then reverse the second half.
