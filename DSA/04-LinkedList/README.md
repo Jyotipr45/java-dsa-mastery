@@ -265,7 +265,7 @@ The full guides are listed in the [patterns index](../../Patterns/README.md).
 
 ### Medium
 
-None yet.
+- [001. Linked List Cycle II](Medium/001-linked-list-cycle-ii/README.md): Floyd's two phases, the meeting point and then a second walk from the head, compared with returning the first repeat from a `HashSet` of visited nodes.
 
 ### Hard
 

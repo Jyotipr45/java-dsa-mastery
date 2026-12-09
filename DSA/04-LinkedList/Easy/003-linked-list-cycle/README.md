@@ -192,7 +192,7 @@ Runs on Java 8, 11, 17, 21 and 25.
 
 ## 13. Interview Follow-ups
 
-- **Where does the cycle start?** ([LeetCode 142](https://leetcode.com/problems/linked-list-cycle-ii/), Medium). From the meeting point, move one pointer from the head and one from the meeting point, one step each. They meet at the start of the cycle. The pattern guide explains why.
+- **Where does the cycle start?** ([Linked List Cycle II](../../Medium/001-linked-list-cycle-ii/README.md), LeetCode 142, Medium). From the meeting point, move one pointer from the head and one from the meeting point, one step each. They meet at the start of the cycle. The pattern guide explains why.
 - **How long is the cycle?** Keep one pointer at the meeting point and walk the other round, counting nodes until it comes back.
 - **Happy Number** ([LeetCode 202](https://leetcode.com/problems/happy-number/), Easy). The same detection on a sequence of numbers instead of nodes, where "next" is a function.
 - **Find the Duplicate Number** ([LeetCode 287](https://leetcode.com/problems/find-the-duplicate-number/), Medium). Read the array as links from index to value; the duplicate is where the cycle starts.
