@@ -194,7 +194,7 @@ Runs on Java 8, 11, 17, 21 and 25.
 
 - **Return the first middle.** Use `while (fast.next != null && fast.next.next != null)`, or start `fast` at `head.next`. This is the version used to split a list into two halves where the first half is not shorter.
 - **Delete the middle node** ([LeetCode 2095](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/), Medium). You need the node before the middle, so keep a `previous` reference behind `slow`, or give `fast` a head start of two nodes.
-- **Palindrome Linked List** ([LeetCode 234](https://leetcode.com/problems/palindrome-linked-list/), Easy). Find the middle, reverse the second half with [Reverse Linked List](../001-reverse-linked-list/README.md), and compare the two halves.
+- **[Palindrome Linked List](../004-palindrome-linked-list/README.md)** (LeetCode 234, Easy). Find the middle, reverse the second half with [Reverse Linked List](../001-reverse-linked-list/README.md), and compare the two halves.
 - **Sort List** ([LeetCode 148](https://leetcode.com/problems/sort-list/), Medium). Merge sort on a list splits it at the first middle on every level.
 - **[Linked List Cycle](../003-linked-list-cycle/README.md)** (LeetCode 141, Easy). The same two pointers, but compared after every move. If the list has a cycle, they meet.
 
