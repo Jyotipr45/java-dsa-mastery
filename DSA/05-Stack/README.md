@@ -301,7 +301,7 @@ The full guides are listed in the [patterns index](../../Patterns/README.md).
 
 ### Easy
 
-None yet.
+- [001. Valid Parentheses](Easy/001-valid-parentheses/README.md): push opening brackets and check each closing bracket against the top, compared with deleting adjacent pairs and with a single counter that misses `([)]`.
 
 ### Medium
 
