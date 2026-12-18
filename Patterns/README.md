@@ -14,7 +14,7 @@ The clues below are starting points, not rules. Several patterns can fit the sam
 | [Prefix Sum](PrefixSum.md) | Sums over many ranges of a fixed array | Written |
 | [Hashing](Hashing.md) | Repeated lookups, counting or finding complements | Written |
 | Binary Search | Sorted data, or a monotonic answer space | Planned |
-| Monotonic Stack | Next greater or next smaller element | Planned |
+| [Monotonic Stack](MonotonicStack.md) | Next greater or next smaller element | Written |
 | Monotonic Queue | Maximum or minimum of every sliding window | Planned |
 | Breadth-First Search | Shortest path in an unweighted graph, level-by-level processing | Planned |
 | Depth-First Search | Exploring every path, connected components, tree traversal | Planned |

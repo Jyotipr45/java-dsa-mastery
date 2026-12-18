@@ -294,7 +294,7 @@ nextGreater([2, 7, 3, 5, 4, 6, 8]) = [7, 8, 5, 6, 6, 8, -1]
 
 The full guides are listed in the [patterns index](../../Patterns/README.md).
 
-- Monotonic Stack (guide planned) for next greater or next smaller element problems, where the stack stays sorted as values are pushed and popped.
+- [Monotonic Stack](../../Patterns/MonotonicStack.md) for next greater or next smaller element problems, where the stack stays sorted as values are pushed and popped.
 - Depth-First Search (guide planned), which uses a stack, either the call stack through recursion or an explicit `Deque`, to go as deep as possible before backing up.
 
 ## Practice problems
