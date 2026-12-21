@@ -305,7 +305,7 @@ The full guides are listed in the [patterns index](../../Patterns/README.md).
 
 ### Medium
 
-None yet.
+- [001. Daily Temperatures](Medium/001-daily-temperatures/README.md): a stack of days still waiting for a warmer day, each popped with its distance, compared with scanning forward from every day and with a right-to-left table of the next index of each temperature.
 
 ### Hard
 
