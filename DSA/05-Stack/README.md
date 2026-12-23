@@ -306,6 +306,7 @@ The full guides are listed in the [patterns index](../../Patterns/README.md).
 ### Medium
 
 - [001. Daily Temperatures](Medium/001-daily-temperatures/README.md): a stack of days still waiting for a warmer day, each popped with its distance, compared with scanning forward from every day and with a right-to-left table of the next index of each temperature.
+- [002. Next Greater Element II](Medium/002-next-greater-element-ii/README.md): the same stack over two passes of a circular array, pushing only in the first, compared with checking up to `n - 1` positions from each element and with running the ordinary loop on a doubled copy.
 
 ### Hard
 
