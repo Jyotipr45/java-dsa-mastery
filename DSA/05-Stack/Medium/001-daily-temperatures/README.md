@@ -198,7 +198,7 @@ Runs on Java 8, 11, 17, 21 and 25.
 ## 14. Interview Follow-ups
 
 - **The next warmer temperature itself, not the wait.** Store `temperatures[i]` into `answer[day]` instead of `i - day`. This is the plain next greater element, as in the Monotonic Stack guide.
-- **The temperatures wrap round, so the search continues from the start.** ([LeetCode 503](https://leetcode.com/problems/next-greater-element-ii/), Next Greater Element II). Run the loop over `2n` steps with `i = k % n`, pushing only in the first pass, as the guide's [circular arrays](../../../../Patterns/MonotonicStack.md#how) part describes.
+- **The temperatures wrap round, so the search continues from the start.** ([Next Greater Element II](../002-next-greater-element-ii/README.md), LeetCode 503). Run the loop over `2n` steps with `i = k % n`, pushing only in the first pass, as the guide's [circular arrays](../../../../Patterns/MonotonicStack.md#how) part describes.
 - **Days arrive one at a time, and each day asks how many consecutive earlier days were no warmer.** ([LeetCode 901](https://leetcode.com/problems/online-stock-span/), Online Stock Span). That is previous greater rather than next greater, so each day is answered as soon as it arrives.
 - **O(1) extra space besides the output.** Scan from right to left and jump through the answers already computed: from day `j = i + 1`, while `temperatures[j] <= temperatures[i]` and `answer[j] > 0`, move to `j + answer[j]`. If `temperatures[j]` is then warmer, the answer is `j - i`; otherwise it is 0. Each jump skips days that are no warmer than day `j`, so they cannot be warmer than day `i` either. It uses the output array itself as the "stack".
 
