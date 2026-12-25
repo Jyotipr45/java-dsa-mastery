@@ -347,11 +347,11 @@ Clues are hints, not rules. Always check that the pattern's assumptions actually
 
 - [Daily Temperatures](../DSA/05-Stack/Medium/001-daily-temperatures/README.md) (Stack, Medium): next greater, returning the distance, with a run that shows popping on `<=` giving the wrong wait for repeated temperatures.
 - [Next Greater Element II](../DSA/05-Stack/Medium/002-next-greater-element-ii/README.md) (Stack, Medium): the circular version, two passes with `i = k % n`, with runs that show one pass missing the wrapped answers.
+- [Online Stock Span](../DSA/05-Stack/Medium/003-online-stock-span/README.md) (Stack, Medium): previous greater on a stream, storing `(price, span)` pairs, with a run that shows popping on `<` cutting the span at an equal price.
 
 The [Stack topic guide](../DSA/05-Stack/README.md#java-implementation) also runs `nextGreater` on a second example. These problems from other sources use the pattern directly:
 
 - [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) (LeetCode 496, Easy): next greater, looked up through a hash map.
-- [Online Stock Span](https://leetcode.com/problems/online-stock-span/) (LeetCode 901, Medium): previous greater on a stream.
 - [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) (LeetCode 84, Hard): previous smaller and next smaller for every bar.
 
 ## Quick revision
